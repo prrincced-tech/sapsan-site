@@ -14,7 +14,7 @@
     phoneHref: '',
     email: 'hello@sapsan-resort.com',
     instagram: '#',
-    instagramLabel: '@sapsan_resort_',
+    instagramLabel: '@sapsan.resort',
 
     address: 'Московская область',
     addressFull: 'Московская область, берег озера',
