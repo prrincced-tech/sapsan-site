@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vercel
+orig_images/
+.env
+.env.local
+.env.*.local

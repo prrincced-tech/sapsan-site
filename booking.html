@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ru" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Бронирование — SAP SAN Resort &amp; Retreat</title>
+<meta name="description" content="Заявка на бронирование домика A-frame или шезлонгов у бассейна SAP SAN. Сотрудник свяжется с вами для проверки доступности и подтверждения.">
+<link rel="canonical" href="booking.html">
+<meta name="theme-color" content="#0D1418">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SAP SAN Resort &amp; Retreat">
+<meta property="og:title" content="Бронирование — SAP SAN">
+<meta property="og:description" content="Заявка на домик или шезлонги у бассейна.">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:image" content="images/terrace-evening-1600.webp">
+
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="assets/favicon-16.png" type="image/png" sizes="16x16">
+<link rel="shortcut icon" href="assets/favicon-48.png" type="image/png">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/cormorant-garamond-cyrillic-normal-300.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/jost-cyrillic-normal-300.woff2" crossorigin>
+<link rel="stylesheet" href="css/core.css?v=56">
+<link rel="stylesheet" href="css/decor.css?v=56">
+<link rel="stylesheet" href="css/pages.css?v=56">
+<script>document.documentElement.className = 'js';</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PFX826TT');</script>
+<!-- End Google Tag Manager -->
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PFX826TT"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+
+
+<div class="preloader" id="preloader" role="status" aria-label="Загрузка">
+  <div class="preloader__inner">
+    <span id="preloaderMark"></span>
+    <div class="preloader__bar"><i class="preloader__fill" id="preloaderFill"></i></div>
+  </div>
+</div>
+<header class="header is-solid" id="header"></header>
+<div class="menu" id="menu" aria-hidden="true" tabindex="-1"></div>
+
+<main id="main" class="section on-paper" style="padding-top:clamp(7rem,16vh,10rem);position:relative;overflow:hidden">
+  <span class="decor decor--willow decor-top-right decor--flip" data-lax="drop" aria-hidden="true"></span>
+
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Хлебные крошки">
+      <a href="index.html">Главная</a><span>/</span><span aria-current="page">Бронирование</span>
+    </nav>
+
+    <div class="head" style="margin:1.4rem 0 clamp(2rem,5vh,3.2rem)">
+      <p class="label" data-reveal>Заявка</p>
+      <h1 class="display d1" data-split style="max-width:13ch">Забронировать место</h1>
+      <p class="lead" data-reveal>Мы проверим доступность дат и позвоним для подтверждения. Заезд с 14:00, выезд до 12:00. Для фиксации даты нужна предоплата.</p>
+    </div>
+
+    <div class="booking__grid">
+      <div>
+        <div class="tabs" role="tablist" aria-label="Тип заявки">
+          <button id="tab-house" role="tab" aria-selected="true" aria-controls="panel-house">Домик</button>
+          <button id="tab-sunbeds" role="tab" aria-selected="false" aria-controls="panel-sunbeds">Шезлонги</button>
+        </div>
+
+        
+        <section id="panel-house" role="tabpanel" aria-labelledby="tab-house">
+          <form class="form" id="formHouse" novalidate>
+            <div class="field">
+              <label for="h-in">Дата заезда *</label>
+              <input type="date" id="h-in" name="checkin" required>
+              <span class="field__err" data-err></span>
+            </div>
+            <div class="field">
+              <label for="h-out">Дата выезда *</label>
+              <input type="date" id="h-out" name="checkout" required>
+              <span class="field__err" data-err></span>
+            </div>
+            <div class="field">
+              <label for="h-house">Домик</label>
+              <select id="h-house" name="house"></select>
+              <span class="field__err" data-err></span>
+            </div>
+            <div class="field">
+              <label for="h-adults">Взрослые *</label>
+              <select id="h-adults" name="adults" required>
+                <option value="1">1</option><option value="2" selected>2</option>
+                <option value="3">3</option><option value="4">4</option>
+                <option value="5">5</option><option value="6">6</option>
+                <option value="7">7</option><option value="8">8</option>
+                <option value="9">9</option><option value="10">10</option>
+              </select>
+              <span class="field__err" data-err></span>
+            </div>
+            <div class="field">
+              <label for="h-kids">Дети</label>
+              <select id="h-kids" name="children">
+                <option value="0" selected>0</option><option value="1">1</option>
+                <option value="2">2</option><option value="3">3</option>
+                <option value="4">4</option><option value="5">5</option>
+                <option value="6">6</option><option value="7">7</option>
+                <option value="8">8</option><option value="9">9</option>
+                <option value="10">10</option>
+              </select>
+              <span class="field__err" data-err></span>
+            </div>
+            <div class="field">
+              <label for="h-name">Имя *</label>
+              <input type="text" id="h-name" name="name" autocomplete="name" required>
+              <span class="field__err" data-err></span>
+            </div>
+            <div class="field">
+              <label for="h-phone">Телефон *</label>
+              <input type="tel" id="h-phone" name="phone" autocomplete="tel" placeholder="+7 ___ ___ __ __" required>
+              <span class="field__err" data-err></span>
+            </div>
+            <div class="field field--full">
+              <label for="h-comment">Комментарий</label>
+              <textarea id="h-comment" name="comment" rows="3" placeholder="Пожелания, количество авто, праздничный повод…"></textarea>
+              <span class="field__err" data-err></span>
+            </div>
+
+            
+            <div class="hp" aria-hidden="true">
+              <label for="h-company">Компания</label>
+              <input type="text" id="h-company" name="company" data-trap tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="form__foot">
+              <p class="form__note">Отправка заявки не означает автоматического подтверждения бронирования.</p>
+              <button class="btn" type="submit">Отправить заявку
+                <svg class="btn__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18M14.4 5.4 21 12l-6.6 6.6"/></svg>
+              </button>
+            </div>
+          </form>
+        </section>
+
+        
+        <section id="panel-sunbeds" role="tabpanel" aria-labelledby="tab-sunbeds" hidden>
+          <form class="form" id="formSunbeds" novalidate>
+            <div class="field">
+              <label for="s-date">Дата посещения *</label>
+              <input type="date" id="s-date" name="date" required>
+              <span class="field__err" data-err></span>
+            </div>
+            <div class="field">
+              <label for="s-count">Количество шезлонгов *</label>
+              <select id="s-count" name="sunbeds" required>
+                <option value="1">1</option><option value="2" selected>2</option>
+                <option value="3">3</option><option value="4">4</option>
+                <option value="5">5</option><option value="6">6</option>
+                <option value="7">7</option><option value="8">8</option>
+              </select>
+              <span class="field__err" data-err></span>
+            </div>
+            <div class="field">
+              <label for="s-adults">Взрослые *</label>
+              <select id="s-adults" name="adults" required>
+                <option value="1">1</option><option value="2" selected>2</option>
+                <option value="3">3</option><option value="4">4</option>
+                <option value="5">5</option><option value="6">6</option>
+                <option value="7">7</option><option value="8">8</option>
+                <option value="9">9</option><option value="10">10</option>
+              </select>
+              <span class="field__err" data-err></span>
+            </div>
+            <div class="field">
+              <label for="s-kids">Дети</label>
+              <select id="s-kids" name="children">
+                <option value="0" selected>0</option><option value="1">1</option>
+                <option value="2">2</option><option value="3">3</option>
+                <option value="4">4</option><option value="5">5</option>
+                <option value="6">6</option><option value="7">7</option>
+                <option value="8">8</option><option value="9">9</option>
+                <option value="10">10</option>
+              </select>
+              <span class="field__err" data-err></span>
+            </div>
+            <div class="field">
+              <label for="s-name">Имя *</label>
+              <input type="text" id="s-name" name="name" autocomplete="name" required>
+              <span class="field__err" data-err></span>
+            </div>
+            <div class="field">
+              <label for="s-phone">Телефон *</label>
+              <input type="tel" id="s-phone" name="phone" autocomplete="tel" placeholder="+7 ___ ___ __ __" required>
+              <span class="field__err" data-err></span>
+            </div>
+            <div class="field field--full">
+              <label for="s-comment">Комментарий</label>
+              <textarea id="s-comment" name="comment" rows="3" placeholder="Пожелания по месту, нужен ли шатёр…"></textarea>
+              <span class="field__err" data-err></span>
+            </div>
+
+            <div class="hp" aria-hidden="true">
+              <label for="s-company">Компания</label>
+              <input type="text" id="s-company" name="company" data-trap tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="form__foot">
+              <p class="form__note">Дети до 5 лет — бесплатно. В стоимость билета входит шезлонг, зонтик и раздевалка.</p>
+              <button class="btn" type="submit">Отправить заявку
+                <svg class="btn__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18M14.4 5.4 21 12l-6.6 6.6"/></svg>
+              </button>
+            </div>
+          </form>
+        </section>
+      </div>
+
+      <aside class="bside" id="bookingSide" data-reveal="0.1"></aside>
+    </div>
+  </div>
+</main>
+
+<footer class="footer on-ink" id="footer"></footer>
+
+<script src="js/vendor/gsap.min.js" defer></script>
+<script src="js/vendor/ScrollTrigger.min.js" defer></script>
+<script src="js/vendor/lax.min.js" defer></script>
+<script src="js/config.js?v=56" defer></script>
+<script src="js/images.js?v=56" defer></script>
+<script src="js/falcon.js?v=56" defer></script>
+<script src="js/data.js?v=56" defer></script>
+<script src="js/brand.js?v=56" defer></script>
+<script src="js/chrome.js?v=56" defer></script>
+<script src="js/pages.js?v=56" defer></script>
+<script src="js/booking.js?v=56" defer></script>
+<script src="js/motion.js?v=56" defer></script>
+</body>
+</html>
