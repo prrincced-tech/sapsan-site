@@ -128,8 +128,7 @@
     const base = (D.config && D.config.apiBase || '').replace(/\/$/, '');
 
     if (!base) {
-      console.info('[SAP SAN] демо-режим, API не налаштовано. Payload:', payload);
-      return new Promise(res => setTimeout(res, 600));
+            return new Promise(res => setTimeout(res, 600));
     }
 
     return fetch(base + '/bookings', {
@@ -176,7 +175,7 @@
         return;
       }
       if (spam === 'throttled') {
-        alert('Это демо-версия сайта: заявка не отправляется.');
+        alert('Не удалось отправить заявку. Попробуйте позже.');
         return;
       }
 
@@ -196,7 +195,7 @@
         })
         .catch(() => {
           if (btn) { btn.disabled = false; btn.innerHTML = label; }
-          alert('Это демо-версия сайта: заявка не отправляется.');
+          alert('Не удалось отправить заявку. Попробуйте позже.');
         });
     });
   }
